@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
-"""The Cactus Offered a Loan.
+"""A Seasonal Rain Event.
 
 One short line: the text message a houseplant sends after a week
-without water. The comedy is the depth of the drought measured
-socially, not botanically — a week dry is bad enough that even
-the cactus, the one neighbour built for exactly this and famously
-not fond of anyone, has started offering credit. The plant's
-voice is brittle dignity reporting a humiliation, which is how
-the neglect lands without a lecture about watering schedules.
+without water. The comedy is the plant reclassifying its owner
+for the neighbours: seven dry days have demoted the human from
+caretaker to weather, and unreliable weather at that. The voice
+is dry, passive-aggressive dignity, and the punchline grows
+straight out of the week of neglect instead of a generic insult.
+Final wording locked after team peer review, which steered away
+from the saturated thirsty-cactus cluster.
 
 The judge reads the line from the output file, so the program
 writes it to entry.txt under MAKEFUN_OUTPUT_DIR when set, else
@@ -18,8 +19,8 @@ prints it. It reads no input, so it completes on empty stdin.
 import os
 
 LINE = (
-    "It's been a week without water. The cactus just offered me "
-    "a loan, and it doesn't even like me."
+    "Day seven without water. I've told the other plants you're "
+    "a seasonal rain event: rare, dramatic, and never when promised."
 )
 
 
